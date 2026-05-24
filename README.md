@@ -1,0 +1,1 @@
+Releases repo for Taajir desktop app
